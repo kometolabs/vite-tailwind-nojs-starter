@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "cssnano": "^9.9.0",
+    "cssnano": "^10.0.0",
     "postcss": "^8.5.34",
     "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
